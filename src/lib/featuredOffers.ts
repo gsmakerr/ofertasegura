@@ -11,49 +11,49 @@ export interface FeaturedOffer {
   url: string;
 }
 
-export const FEATURED_UPDATED = "2026-11-27";
+export const FEATURED_UPDATED = "2026-12-01";
 
 export const FEATURED_OFFERS: FeaturedOffer[] = [
   {
-    title: "Air Fryer Oven Philco 16L Digital com Visor",
+    title: "Kit 10 Potes de Vidro Herméticos 640 ml Vitrex",
     store: "Mercado Livre",
-    highlight: "8 funções pré-programadas e visor de vidro. Nota 4,9.",
+    highlight: "Vedação hermética e vai do freezer ao forno. Nota 4,9.",
     image: "/ofertas/oferta-1.webp",
-    url: "https://meli.la/2KYnT6T",
+    url: "https://meli.la/2S4XCWx",
   },
   {
-    title: "Power Bank Mini 10.000 mAh com Cabo Embutido",
+    title: "Cascata de Natal 400 LEDs 10 m com 8 Funções",
     store: "Shopee",
-    highlight: "Cabe no bolso e carrega 2 aparelhos ao mesmo tempo. Nota 4,6.",
+    highlight: "10 metros de luz e 8 efeitos ou luz fixa. Nota 4,9.",
     image: "/ofertas/oferta-2.webp",
-    url: "https://s.shopee.com.br/7Kys9qRaVr",
+    url: "https://s.shopee.com.br/2VtinRAlzT",
   },
   {
-    title: "Soundbar LG S40T 300W com Subwoofer",
+    title: "Árvore de Natal Pinheiro 2,10 m com 1.200 Galhos",
     store: "Mercado Livre",
-    highlight: "Sistema 2.1 com subwoofer e Bluetooth. Nota 4,9.",
+    highlight: "Galhos realistas e 9 bolinhas de brinde. Nota 4,9.",
     image: "/ofertas/oferta-3.webp",
-    url: "https://meli.la/2jqmBD1",
+    url: "https://meli.la/1tyvxzR",
   },
   {
-    title: "Tablet Samsung Galaxy Tab S10 Lite 128 GB",
+    title: "Smart TV Samsung 32\" HD LS32H5000",
     store: "Mercado Livre",
-    highlight: "Tela de 10,9\" a 90 Hz e S Pen inclusa. Nota 4,9.",
+    highlight: "Wi-Fi e apps de streaming na tela HD. Nota 4,8.",
     image: "/ofertas/oferta-4.webp",
-    url: "https://meli.la/2hVGZ3F",
+    url: "https://meli.la/1NEW5D7",
   },
   {
-    title: "Pote Hermético de Vidro 370 ml com Travas",
+    title: "Globo de Neve de Vidro 8 cm para o Natal",
     store: "Shopee",
-    highlight: "Vedação hermética e corpo transparente. Nota 4,9.",
+    highlight: "Enfeite de vidro que vira ótimo presente. Nota 4,9.",
     image: "/ofertas/oferta-5.webp",
-    url: "https://s.shopee.com.br/AKcTjN2Z1u",
+    url: "https://s.shopee.com.br/5LDu9iSIRU",
   },
   {
-    title: "Kit Organizador de Pia sem Furar",
+    title: "Kit Sousplat e Caminho de Mesa de Natal",
     store: "Shopee",
-    highlight: "Suporte para rodo, pano e esponja, com fita adesiva. Nota 4,8.",
+    highlight: "Mesa posta de Natal com tecido premium. Nota 4,9.",
     image: "/ofertas/oferta-6.webp",
-    url: "https://s.shopee.com.br/7AfRxYf5Pf",
+    url: "https://s.shopee.com.br/9AQciohI0E",
   },
 ];
